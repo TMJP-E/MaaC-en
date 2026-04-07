@@ -16,9 +16,9 @@ const config: QuartzConfig = {
     analytics: {
       provider: "umami",
       host: "https://cloud.umami.is/script.js",
-      websiteId: "", //Must edit for each repository website.
+      websiteId: "cb9b11e7-0783-4893-a83a-cba08ad6d9e6",
     },
-    locale: "en-US", //Adjust to translation language.
+    locale: "en-US",
     baseUrl: "tmjp-e.github.io/MaaC",
     ignorePatterns: [
       "private",
