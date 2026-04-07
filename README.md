@@ -8,9 +8,7 @@ It is also a project, part of a development series, which will be addressed late
 
 This version of the project is the _English_ translation, with the indicated filed modified accordingly.
 
-## Common Features
-
-Planned and implemented features on a check list, which do not depend on the translation and can be distributed as part of the template.
+## Chapter Progress
 
 - [x] _**Chapter 1**_
 - [ ] _**Chapter 2**_
